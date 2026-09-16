@@ -1,4 +1,41 @@
 #### History (since 2025/03/12)
+- 2026/09/16
+  ```sh
+  ├── prov
+  │   └── 2024
+  │       └── 2024GXCPC
+  │           └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+  └── regional
+      └── ap
+          └── 2018
+              └── SG 2018
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp
+  ```
+- 2026/09/15
+  ```sh
+  ├── luogu
+  │   └── P5385.cpp | P6684.cpp
+  └── prov
+      └── 2023
+          └── GXCPC 2023
+              └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+  ```
+- 2026/09/10
+  ```sh
+  └── atcoder
+      └── abc
+          ├── 160-169
+          │   └── abc168
+          │       └── abc168f.cpp [cover]
+          └── 170-179
+              └── abc170
+                  └── abc170a.cpp | abc170b.cpp | abc170c.cpp | abc170d.cpp | abc170e.cpp | abc170f.cpp
+  ```
+- 2026/09/08
+  ```sh
+  └── luogu
+      └── P5649.cpp [cover]
+  ```
 - 2026/09/10
   ```sh
   └── atcoder

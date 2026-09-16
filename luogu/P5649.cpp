@@ -1,78 +1,38 @@
 #include "YRS/all.hpp"
 #include "YRS/IO/fio.hpp"
-#include "YRS/ds/lct/lct_sub_sayo.hpp"
-
-struct MX {
-  static constexpr bool commute = 1;
-  struct X {
-    ll s;
-    int mx, mn;
-    X(ll s, int mx, int mn) : s(s), mx(mx), mn(mn) {}
-    X() : X(0, ine<int>, inf<int>) {}
-    X(int x) : X(x, x, x) {}
-  };
-  using A = PLL;
-  static X unit() { return X(); }
-  static X op(const X &a, const X &b) {
-    return {a.s + b.s, max(a.mx, b.mx), min(a.mn, b.mn)};
-  }
-  static A id() { return {1, 0}; }
-  static A fu(const A &a, const A &b) {
-    return {a.fi * b.fi, a.se * b.fi + b.se};
-  }
-  static X map(X x, A f, ll n) {
-    if (not n) return x;
-    x.s = x.s * f.fi + f.se * n;
-    x.mx = (ll)x.mx * f.fi + f.se;
-    x.mn = (ll)x.mn * f.fi + f.se;
-    return x;
-  }
-  static X make(int x) { return {(ll)x, x, x}; }
-};
+#include "YRS/al/am/sum_minmax_affine.hpp"
+#include "YRS/ds/toptree/toptree_sayo.hpp"
 
 void Yorisou() {
   INT(N, Q);
-  lct_sub_sayo<MX> g(N);
-  VEC(PII, es, N - 1);
-  FOR(i, N) {
+  VEC(PII, e, N - 1);
+  using M = Sum_minmax_affine<int>;
+  toptree<Top_sayo<M>> g(N, [](int) {
     INT(x);
-    g.set(i, x);
-  }
-  for (Z [a, b] : es) g.link(a - 1, b - 1);
+    return M::X{x, x, x};
+  });
+  for (var [a, b] : e) g.link(a - 1, b - 1);
   INT(rt);
   --rt;
-  int x, y, z;
   FOR(Q) {
-    INT(op);
-    if (op == 0) {
-      IN(x, y), g.apply_sub(x - 1, rt, {0, y});
-    } else if (op == 1) {
-      IN(rt), --rt;
-    } else if (op == 2) {
-      IN(x, y, z), g.apply(x - 1, y - 1, {0, z});
-    } else if (op == 3) {
-      IN(x), print(g.prod_sub(x - 1, rt).mn);
-    } else if (op == 4) {
-      IN(x), print(g.prod_sub(x - 1, rt).mx);
-    } else if (op == 5) {
-      IN(x, y), g.apply_sub(x - 1, rt, {1, y});
-    } else if (op == 6) {
-      IN(x, y, z), g.apply(x - 1, y - 1, {1, z});
-    } else if (op == 7) {
-      IN(x, y), print(g.prod(x - 1, y - 1).mn);
-    } else if (op == 8) {
-      IN(x, y), print(g.prod(x - 1, y - 1).mx);
+    INT(op, x);
+    --x;
+    if (op == 1) rt = x;
+    else if (op == 0 or op == 5) {
+      INT(a);
+      g.apply_sub(rt, x, M::A{op == 5, a});
+    } else if (op == 2 or op == 6) {
+      INT(y, a);
+      g.apply_path(x, y - 1, M::A{op == 6, a});
     } else if (op == 9) {
-      IN(x, y);
-      --x, --y;
-      g.evert(rt);
-      if (g.lca(x, y) == x) continue;
-      g.cut_fa(x);
-      g.link(x, y);
-    } else if (op == 10) {
-      IN(x, y), print(g.prod(x - 1, y - 1).s);
+      INT(y);
+      g.evert(rt), g.move_sub(x, y - 1);
+    } else if (op == 3 or op == 4 or op == 11) {
+      Z a = g.prod_sub(rt, x);
+      print(M::op(a.p, a.s)[op == 11 ? 0 : op - 2]);
     } else {
-      IN(x), print(g.prod_sub(x - 1, rt).s);
+      INT(y);
+      print(g.prod_path(x, y - 1).p[op == 10 ? 0 : op - 6]);
     }
   }
 }

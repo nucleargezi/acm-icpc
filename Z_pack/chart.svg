@@ -18,8 +18,8 @@
   <g transform="translate(135.694,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">aizu</text>
   </g>
-  <rect x="185.342" y="372.224" width="63.4833" height="297.776" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
-  <text x="217.083" y="364.224" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">1006</text>
+  <rect x="185.342" y="370.448" width="63.4833" height="299.552" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
+  <text x="217.083" y="362.448" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">1012</text>
   <g transform="translate(217.083,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">atcoder</text>
   </g>
@@ -53,8 +53,8 @@
   <g transform="translate(705.417,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">loj</text>
   </g>
-  <rect x="755.064" y="452.736" width="63.4833" height="217.264" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
-  <text x="786.806" y="444.736" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">734</text>
+  <rect x="755.064" y="452.144" width="63.4833" height="217.856" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
+  <text x="786.806" y="444.144" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">736</text>
   <g transform="translate(786.806,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">luogu</text>
   </g>
@@ -68,8 +68,8 @@
   <g transform="translate(949.583,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">project_euler</text>
   </g>
-  <rect x="999.231" y="577.352" width="63.4833" height="92.648" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
-  <text x="1030.97" y="569.352" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">313</text>
+  <rect x="999.231" y="569.656" width="63.4833" height="100.344" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
+  <text x="1030.97" y="561.656" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">339</text>
   <g transform="translate(1030.97,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">prov</text>
   </g>
@@ -78,8 +78,8 @@
   <g transform="translate(1112.36,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">qoj</text>
   </g>
-  <rect x="1162.01" y="621.752" width="63.4833" height="48.248" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
-  <text x="1193.75" y="613.752" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">163</text>
+  <rect x="1162.01" y="618.2" width="63.4833" height="51.8" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
+  <text x="1193.75" y="610.2" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">175</text>
   <g transform="translate(1193.75,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">regional</text>
   </g>
