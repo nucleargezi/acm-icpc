@@ -1,11 +1,10 @@
 #include "YRS/all.hpp"
 #include "YRS/IO/fio.hpp"
 #include "YRS/string/hs.hpp"
-#include "YRS/poly/fps.hpp"
+#include "YRS/fps/conv.hpp"
 
-using mint = M99;
-using fps = vc<mint>;
-fps_t<mint> X;
+using T = M99;
+
 void Yorisou() {
   INT(N, K);
   STR(s);
@@ -22,14 +21,11 @@ void Yorisou() {
     reverse(s);
     return f;
   };
-  fps f = X.conv(gen(), gen());
+  fps f = gen() * gen();
   if (K == 0) return print(f[N]);
-  mint rs;
-  FOR(i, K, N + 1) rs += X.C(i - 1, K - 1) * f[N - i];
+  T rs;
+  FOR(i, K, N + 1) rs += C(i - 1, K - 1) * f[N - i];
   print(rs);
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

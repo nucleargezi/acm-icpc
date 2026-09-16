@@ -23,7 +23,4 @@ void Yorisou() {
   print(rs);
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

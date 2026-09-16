@@ -38,7 +38,4 @@ void Yorisou() {
   print('!', si(s) ? s[0] : 1);
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

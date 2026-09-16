@@ -12,7 +12,7 @@ void Yorisou() {
   FOR(i, N) a.ep(a[i]);
   vc<ll> dat(N + N);
   FOR(i, N + N) dat[i] = a[i].sq();
-  range_max<ll, 0> st(dat);
+  range_max<ll> st(dat);
 
   for (Z &[x, y] : a) {
     ll g = gcd(x, y);
@@ -33,7 +33,7 @@ void Yorisou() {
   FOR(i, N) {
     int L = l[i], R = r[i + K - 1];
     P f = a[L], t = a[R];
-    re an = P::angle(f, {0, 0}, t);
+    re an = angle(f, {0, 0}, t);
     if (ccw(f, P{0, 0}, t) == 1) an = 2 * pi - an;
     if (a[L] == a[R] and r[L] < R) an = pi * 2;
     chmin(s, st.prod(L, R + 1) * an);
@@ -44,5 +44,4 @@ void Yorisou() {
 int main() {
   INT(T);
   FOR(T) Yorisou();
-  return 0;
 }

@@ -10,5 +10,4 @@ void Yorisou() {
 int main() {
   INT(T);
   FOR(T) Yorisou();
-  return 0;
 }

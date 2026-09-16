@@ -17,7 +17,4 @@ void Yorisou() {
   }
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

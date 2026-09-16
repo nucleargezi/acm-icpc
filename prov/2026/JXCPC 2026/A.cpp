@@ -2,9 +2,11 @@
 #include "YRS/IO/fio.hpp"
 
 using T = array<array<array<int, 6>, 6>, 6>;
+
 void se(T &a) {
   FOR(i, 6) FOR(k, 6) FOR(j, 6) a[i][k][j] = -1;
 }
+
 void Yorisou() {
   INT(N);
   VEC(int, a, N);
@@ -38,7 +40,4 @@ void Yorisou() {
   print(rs + N);
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }
