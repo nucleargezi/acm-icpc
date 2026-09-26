@@ -12,7 +12,7 @@ void Yorisou() {
   }
   hld v(g, 0, 1);
   hld_sayo<int, Sum_affine<int>> seg(v);
-  
+
   INT(Q);
   string op;
   FOR(Q) {

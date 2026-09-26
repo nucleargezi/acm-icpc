@@ -1,44 +1,30 @@
-#define YRSD
 #include "YRS/all.hpp"
-#include "YRS/debug.hpp"
-// #include "YRS/IO/fast_io.hpp"
-// #include "YRS/random/rng.hpp"
-#include "YRS/ds/treap/treap_monoid.hpp"
-#include "YRS/ds/monoid/max.hpp"
+#include "YRS/IO/fio.hpp"
+#include "YRS/ds/avl_leaf/avl_mset.hpp"
 
-#define tests 1
-#define fl 0
-#define DB 10
-using MX = monoid_max<ll>;
-using DS = treap_monoid<MX>;
+using DS = avl_leaf_mset<int>;
 using np = DS::np;
+
 int N, Q;
-uint ans = 7, s;
-uint rd() { return s = s * 17 + ans, s % N + 1; }
+uint rs = 7, s;
+
+uint gen() { return s = s * 17 + rs, s % N + 1; }
+
 void Yorisou() {
   IN(N, Q, s);
-  DS seg;
-  vc<ll> dat(N);
-  np s = seg.newnode(dat);
+  vc<int> a(N + 1);
+  DS g(2 * N);
+  np t = g.ins(0, 0, N);
   FOR(Q) {
-    int x, y;
-    x = rd(), y = rd(); 
-    --x;
-    ll e = dat[x];
-    Z [ls, rs] = seg.split_max_right(s, [&](ll x) {
-      return x < e;
-    });
-    Z [del, r] = seg.split(rs, 1);
-    dat[x] -= 1ll << 30;
-    dat[x] += y;
-    e = dat[x];
-    Z [l, m] = seg.split_max_right(ls, [&](ll x) {
-      return x < e;
-    });
-    ans = l ? l->sz : 0;
-    s = seg.merge(l, seg.newnode(e));
-    s = seg.merge(s, m ,r);
-    print(ans);
+    int i = gen(), x = gen();
+    t = g.del(t, a[i]);
+    a[i] += x - 1500001;
+    t = g.ins(t, a[i]);
+    print(rs = g.rank(t, a[i]));
   }
 }
-#include "YRS/aa/main.hpp"
+
+int main() {
+  INT(T);
+  FOR(T) Yorisou();
+}

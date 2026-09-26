@@ -10,6 +10,8 @@ using MX = Major_voting;
 using X = MX::X;
 using Seg = segd_sp<Add<int>>;
 using np = Seg::np;
+MX S;
+
 void Yorisou() {
   INT(N, Q);
   vc<deque<int>> v(N + Q);
@@ -42,13 +44,15 @@ void Yorisou() {
     } else if (op == 3) {
       INT(sz);
       VEC(int, id, sz);
-      X r = MX::unit();
-      for (int &i : id) r = MX::op(r, q[--i].prod());
-      int x = r.fi, s = 0, al = 0;
-      for (int i : id) {
+      int x = 0;
+      ll c = 0, s = 0, al = 0;
+      for (int &i : id) {
+        Z [a, b] = q[--i].prod();
+        if (x == a) c += b;
+        else if ((c -= b) < 0) x = a, c = -c;
         al += si(v[i]);
-        s += seg.prod(t[i], x, x + 1);
       }
+      for (int i : id) s += seg.get(t[i], x);
       print(s + s > al ? x + 1 : -1);
     } else {
       INT(x, y, z);

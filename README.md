@@ -4,7 +4,7 @@
 
 ## Platform Statistics
 #### Summary (since 2024/12)
-- 2026/09/16   problems: 5088;
+- 2026/09/27   problems: 5147;
 - 2026/08/26   problems: 4858;
 - 2026/07/26   problems: 4701;
 - 2026/06/24   problems: 4387;
@@ -27,6 +27,67 @@
 - 2025/01/30   problems: 833;
 - 2024/12/31   problems: 485;
 #### History (since 2025/03/12)
+- 2026/09/27
+  ```sh
+  └── luogu
+      └── P10624.cpp | P11544.cpp | P13338.cpp | P2063.cpp | P2508.cpp | P4406.cpp [cover] | P5696.cpp | P7397.cpp | P7651.cpp
+  ```
+- 2026/09/26
+  ```sh
+  ├── codeforces
+  │   └── div1
+  │       └── 142 cf102 -ak
+  │           └── 142E.cpp [cover]
+  └── prov
+      └── 2022
+          └── HK
+              └── G.cpp
+  ```
+- 2026/09/25
+  ```sh
+  └── prov
+      ├── 2022
+      │   └── HK
+      │       └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp
+      └── 2026
+          └── SY inv
+              └── A.cpp | B.cpp | C.cpp | D.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+  ```
+- 2026/09/24
+  ```sh
+  └── prov
+      └── 2026
+          └── SY inv
+              └── E.cpp | F.cpp
+  ```
+- 2026/09/23
+  ```sh
+  └── luogu
+      └── P1955.cpp | P2146.cpp [cover] | P2150.cpp | P4074.cpp | P5019.cpp | P5020.cpp | P5021.cpp | P5023.cpp | P5024.cpp [cover] | P5049.cpp | P6019.cpp [cover]
+  ```
+- 2026/09/22
+  ```sh
+  └── luogu
+      └── P14994.cpp | P2483.cpp [cover] | P3810.cpp [cover] | P5338.cpp [cover] | P8496.cpp [cover]
+  ```
+- 2026/09/18
+  ```sh
+  └── luogu
+      └── P1173.cpp | P14614.cpp | P14618.cpp | P14620.cpp | P14622.cpp | P1995.cpp | P2333.cpp | P2510.cpp | P3061.cpp | P3122.cpp | P4724.cpp
+  ```
+- 2026/09/17
+  ```sh
+  ├── camp_like
+  │   └── upencup
+  │       └── 2019
+  │           └── Stage 05: Grand Prix of Korea
+  │               └── G.cpp | I.cpp | K.cpp
+  └── regional
+      └── eu
+          └── 2005
+              └── BAPC
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp
+  ```
 - 2026/09/16
   ```sh
   ├── prov

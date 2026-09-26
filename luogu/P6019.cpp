@@ -9,21 +9,17 @@ void Yorisou() {
   uint ls = 0;
   FOR(Q) {
     INT(op, l, r);
-    l ^= ls, r ^= ls;
-    --l;
+    l ^= ls, r ^= ls, --l;
     if (op == 1) {
       INT(x);
       x ^= ls;
       g.apply(l, r, x);
     } else {
-      ll s = g.prod(l, r);
+      Z s = g.prod(l, r);
       print(s);
       ls = s;
     }
   }
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

@@ -2,16 +2,15 @@
 #include "YRS/IO/fio.hpp"
 #include "YRS/ds/order/order3.hpp"
 
+using T = array<int, 3>;
+
 void Yorisou() {
   INT(N, K);
-  vc<array<int, 3>> a(N);
-  FOR(i, N) IN(a[i][0], a[i][1], a[i][2]);
-  vc<int> rs(N);
-  for (int x : order3(a, K)()) ++rs[x];
-  FOR(i, N) print(rs[i]);
+  VEC(T, a, N);
+  for (Z &[a, b, c] : a) --a, --b, --c;
+  vc<int> c(N);
+  for (int x : order3<0>(a, K)) ++c[x];
+  for (int x : c) print(x);
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }
