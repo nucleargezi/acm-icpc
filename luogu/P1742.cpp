@@ -1,17 +1,16 @@
-#include "YRS/Z_H/MeioN.hpp"
 #include "YRS/all.hpp"
-#include "YRS/geo/17-minimum_enclosing_circle.hpp"
+#include "YRS/IO/fio.hpp"
+#include "YRS/ge/exp/min_circle.hpp"
 
-// #define tests
-using RE = long double;
-using P = point<RE>;
-using C = circle<RE>;
+using re = ld;
+using P = point<re>;
+
 void Yorisou() {
-  INT(n);
-  VEC(P, a, n);
-  meion [C, i, k, j] = minimum_enclosing_circle(a);
-  cout << fixed << std::setprecision(10);
-  UL(C.r);
-  UL(C.O.x, C.O.y);
+  INT(N);
+  VEC(P, a, N);
+  Z [O, R] = get<0>(min_circle(a));
+  print(R);
+  print(O);
 }
-#include "YRS/Z_H/main.hpp"
+
+int main() { Yorisou(); }

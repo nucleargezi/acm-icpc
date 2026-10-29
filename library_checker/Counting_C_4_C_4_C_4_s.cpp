@@ -8,7 +8,4 @@ void Yorisou() {
   print(count_c4(N, es));
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

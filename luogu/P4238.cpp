@@ -1,15 +1,14 @@
 #include "YRS/all.hpp"
 #include "YRS/IO/fio.hpp"
+#include "YRS/fps/ntt_simd.hpp"
 #include "YRS/fps/inv.hpp"
 
-using mint = M99;
+using T = M99;
+
 void Yorisou() {
   INT(N);
-  VEC(mint, f, N);
+  VEC(T, f, N);
   print(inv(f));
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

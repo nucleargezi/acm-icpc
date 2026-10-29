@@ -1,4 +1,18 @@
 #### History (since 2025/03/12)
+- 2026/10/30
+  ```sh
+  ├── library_checker
+  │   └── Counting_C_4_C_4_C_4_s.cpp [cover] | Many_Factorials.cpp [cover] | Prefix_Sum_of_Polynomial.cpp
+  ├── loj
+  │   └── 180_正则二分图匹配.cpp
+  ├── luogu
+  │   └── P10062.cpp | P12621.cpp | P12623.cpp | P12626.cpp | P12629.cpp | P1742.cpp [cover] | P3803.cpp [cover] | P4238.cpp [cover] | P4512.cpp [cover] | P4721.cpp [cover] | P4723.cpp [cover] | P4725.cpp [cover] | P4726.cpp [cover] | P4781.cpp [cover] | P5050.cpp [cover] | P5158.cpp [cover] | P5205.cpp [cover] | P5245.cpp [cover] | P5264.cpp [cover] | P5265.cpp [cover] | P5277.cpp [cover] | P5373.cpp [cover] | P5383.cpp [cover] | P5393.cpp [cover] | P5394.cpp [cover] | P5408.cpp [cover] | P5667.cpp [cover] | P5809.cpp [cover] | P6292.cpp [cover] | P6800.cpp [cover] | P7603.cpp [cover] | P9062.cpp [cover] | P9358.cpp | P9359.cpp | P9360.cpp | P9362.cpp | P9363.cpp | P9364.cpp | P9367.cpp | P9368.cpp | P9369.cpp
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 CCPC 绵阳
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | G.cpp | H.cpp | K.cpp | L.cpp | M.cpp
+  ```
 - 2026/09/27
   ```sh
   └── luogu

@@ -5,8 +5,9 @@
 void Yorisou() {
   INT(N, Q);
   vc<vc<int>> fa(N + 1);
-  FOR(i, 2, N + 1) if (fa[i].empty()) FOR(k, i, N + 1, i) fa[k].ep(i);
-
+  FOR(i, 2, N + 1) if (fa[i].empty()) {
+    FOR(k, i, N + 1, i) fa[k].ep(i);
+  }
   bina_alarm<ll> a(N + 1, 32);
   ll ls = 0;
   FOR(Q) {

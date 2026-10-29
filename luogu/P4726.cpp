@@ -1,15 +1,14 @@
 #include "YRS/all.hpp"
-#include "YRS/debug.hpp"
 #include "YRS/IO/fio.hpp"
-#include "YRS/fps/online_exp.hpp"
+#include "YRS/fps/ntt_simd.hpp"
+#include "YRS/fps/exp.hpp"
 
-using mint = M99;
+using T = M99;
+
 void Yorisou() {
   INT(N);
-  VEC(mint, f, N);
-  online_exp<mint> g;
-  FOR(i, N) f[i] = g(f[i]);
-  print(f);
+  VEC(T, f, N);
+  print(exp(f));
 }
 
 int main() { Yorisou(); }

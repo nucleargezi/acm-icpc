@@ -6,13 +6,9 @@ void Yorisou() {
   STR(s);
   for (char &c : s) c -= 'a';
   INT(Q);
-  range_dis_substr g(s, Q);
   VEC(PII, q, Q);
   for (Z &[l, r] : q) --l;
-  for (ll x : g.slv(q)) print(x);
+  for (ll x : range_dis_substr(move(s), move(q))) print(x);
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

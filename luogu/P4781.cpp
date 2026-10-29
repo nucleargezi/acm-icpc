@@ -3,11 +3,15 @@
 #include "YRS/fps/lag.hpp"
 
 using T = M99;
+
 void Yorisou() {
-  INT(N, c);
-  fps a(N), b(N);
-  FOR(i, N) IN(a[i], b[i]);
-  print(lag_dis(a, b, c));
+  INT(N, K);
+  lagt<T> f(N);
+  FOR(N) {
+    INT(a, b);
+    f.add(a, b);
+  }
+  print(f(K));
 }
 
 int main() { Yorisou(); }

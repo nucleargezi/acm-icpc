@@ -1,21 +1,14 @@
-#define YRSD
-// #include "YRS/aa/fast.hpp"
 #include "YRS/all.hpp"
-#include "YRS/debug.hpp"
-#include "YRS/IO/fast_io.hpp"
-// #include "YRS/random/rng.hpp"
-// #include "YRS/ds/basic/retsu.hpp"
-// #include "YRS/mod/mint.hpp"
-// #include "YRS/aa/def.hpp"
-#include "YRS/poly/ffp.hpp"
+#include "YRS/IO/fio.hpp"
+#include "YRS/fps/ntt_simd.hpp"
+#include "YRS/fps/ffp.hpp"
 
-using mint = M99;
-using fps = vc<mint>;
-fps_t<mint> X;
+using T = M99;
+
 void Yorisou() {
   INT(N);
-  VEC(mint, f, N);
-  print(X.ffp_to_p(f));
+  VEC(T, f, N);
+  print(ffp_to_p(f));
 }
-constexpr int tests = 0, fl = 0, DB = 10;
-#include "YRS/aa/main.hpp"
+
+int main() { Yorisou(); }

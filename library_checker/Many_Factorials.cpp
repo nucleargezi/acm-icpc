@@ -1,19 +1,16 @@
 #include "YRS/all.hpp"
 #include "YRS/IO/fio.hpp"
-#include "YRS/poly/fac_large.hpp"
+#include "YRS/fps/fac_large.hpp"
 
-using mint = M99;
-fps_t<mint> X;
+using T = M99;
+
 void Yorisou() {
-  INT(N);
-  Z f = X.fac_large();
-  FOR(N) {
+  fac_large<T> f;
+  INT(Q);
+  FOR(Q) {
     INT(x);
     print(f[x]);
   }
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

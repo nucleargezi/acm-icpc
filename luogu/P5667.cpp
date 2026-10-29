@@ -3,6 +3,7 @@
 #include "YRS/fps/lag.hpp"
 
 using T = M99;
+
 void Yorisou() {
   INT(N, M);
   VEC(T ,f, N + 1);
