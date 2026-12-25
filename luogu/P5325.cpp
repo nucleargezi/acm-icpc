@@ -1,17 +1,19 @@
 #include "YRS/all.hpp"
-#include "YRS/pr/min_25.hpp"
-#include "YRS/mod/mint_t.hpp"
+#include "YRS/IO/fio.hpp"
+#include "YRS/mod/mint.hpp"
+#include "YRS/pr/diri.hpp"
+#include "YRS/pr/powerful_sum.hpp"
 
-using mint = M11;
-constexpr mint in = mint(6).inv();
 void Yorisou() {
-  LL(N);
-  psum<mint> a(N), b(N);
-  a.sum();
-  b.ke([&](ll x) { return mint(x) * (x + 1) * (x << 1 | 1) * in; });
-  Z fnp = [&](ll x) { return b[x] - a[x]; };
-  Z fnpk = [&](ll x) { return mint(x) * (x - 1); };
-  print(min_25<mint>(N, fnpk, fnp));
+  LL(n);
+  diri d(n);
+  M11 h = M11(2).inv(), t = M11(6).inv();
+  Z id = d.table<M11>([&](M11 x) { return x * (x + 1) * h; });
+  Z sq = d.table<M11>([&](M11 x) { return x * (x + 1) * (x * 2 + 1) * t; });
+  Z s = d.div(sq, id);
+  Z f = [](int, int, ll q) { return M11(q) * (q - 1); };
+  Z g = [](int p, int, ll q) { return M11(q) * (q - q / p); };
+  print(powerful_sum<M11>(n, f, g, [&](ll x) { return s[d.id(x)]; }));
 }
 
 int main() { Yorisou(); }

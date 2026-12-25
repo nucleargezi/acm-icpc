@@ -1,12 +1,11 @@
 #include "YRS/all.hpp"
 #include "YRS/IO/fio.hpp"
-#include "YRS/ds/range/range_lis.hpp"
+#include "YRS/ds/range/range_lis_w.hpp"
 
 void Yorisou() {
   INT(N, Q);
   VEC(int, a, N);
-  for (int &x : a) --x;
-  range_lis g(a);
+  range_lis_w<int> g(a);
   FOR(Q) {
     INT(l, r);
     --l;
@@ -14,7 +13,4 @@ void Yorisou() {
   }
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

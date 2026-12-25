@@ -7,16 +7,14 @@ void Yorisou() {
   INT(N, K, Q, D);
   vc<vc<int>> a(K, vc<int>(N));
   IN(a);
-  next_prod<Xor<int>> g(a);
-  int ls = 0;
+  next_prod<Xor<int>> ds(move(a));
+
+  int rs = 0;
   FOR(i, 1, Q + 1) {
     INT(x);
-    ls = g.prod(x ^ ls);
-    if (i % D == 0) print(ls);
+    rs = ds.prod(x ^ rs);
+    if (i % D == 0) print(rs);
   }
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

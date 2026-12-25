@@ -1,23 +1,16 @@
 #include "YRS/all.hpp"
 #include "YRS/IO/fio.hpp"
-#include "YRS/gg/max_anti_chain.hpp"
+#include "YRS/gg/max_anti_chain_w.hpp"
 
-bitset<200> a[200];
 void Yorisou() {
   INT(N, M);
-  FOR(M) {
-    INT(f, t);
-    --f, --t;
-    a[f][t] = 1;
-  }
-  FOR(k, N) FOR(i, N) if (a[i][k]) a[i] |= a[k];
   vc<vc<int>> g(N);
-  FOR(i, N) FOR(k, N) if (a[i][k]) g[i].ep(k);
-  print(si(max_anti_chain(g)));
+  FOR(M) {
+    INT(a, b);
+    --a, --b;
+    g[a].ep(b);
+  }
+  print(max_anti_chain_w<int>(g, vi(N, 1)).fi);
 }
 
-
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

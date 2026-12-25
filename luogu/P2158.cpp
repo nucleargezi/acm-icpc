@@ -1,26 +1,16 @@
-#include "MeIoN_Lib/MeIoN_all.hpp"
-#include "MeIoN_Lib/math/euler_phi.hpp"
+#include "YRS/all.hpp"
+#include "YRS/IO/fio.hpp"
+#include "YRS/pr/gcd_traverse.hpp"
 
-void before() {}
-
-// #define tests
-NAME MeIoN_is_UMP45() {
-    int n;
-    std::cin >> n;
-    vector v = pre_sum<false>(euler_phi_table<ll>(--n));
-    std::cout << (n ? (v[n] << 1 | 1) : 0) << '\n';
+void Yorisou() {
+  INT(N);
+  if (N == 1) return print(0);
+  --N;
+  ll s = 2, c = N;
+  Z upd = [&](int, int a, int b) { c += b - a; };
+  Z ke = [&](int) { s += c; };
+  gcd_traverse<1>(N, upd, ke);
+  print(s);
 }
 
-// 日々を貪り尽くしてきた
-int main() {
-    std::cin.tie(nullptr)->sync_with_stdio(false);
-    std::cout << std::fixed << std::setprecision(12);
-    // freopen("in","r",stdin);
-    // freopen("outt","w",stdout);
-    before();
-#ifdef tests
-    std::cin >> T;
-#endif
-    while (T--) { MeIoN_is_UMP45(); }
-    iroha 0;
-}
+int main() { Yorisou(); }

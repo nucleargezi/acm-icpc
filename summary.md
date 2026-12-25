@@ -1,4 +1,117 @@
 #### History (since 2025/03/12)
+- 2026/12/25
+  ```sh
+  └── luogu
+      └── P1138.cpp | P1976.cpp | P2664.cpp | P2750.cpp | P2805.cpp | P3749.cpp | P3962.cpp | P4210.cpp | P4484.cpp
+  ```
+- 2026/12/24
+  ```sh
+  └── luogu
+      └── P10101.cpp | P1099.cpp | P11232.cpp | P1198.cpp | P14368.cpp | P14919.cpp | P1641.cpp | P17270.cpp | P2401.cpp | P3266.cpp | P3554.cpp | P3563.cpp | P3626.cpp | P4280.cpp | P4733.cpp | P7531.cpp | P8391.cpp
+  ```
+- 2026/12/23
+  ```sh
+  └── luogu
+      └── P10007.cpp | P10478.cpp | P10938.cpp [cover] | P10960.cpp | P10961.cpp | P1186.cpp | P1209.cpp | P1792.cpp | P2176.cpp | P2685.cpp | P2774.cpp | P3140.cpp | P4298.cpp | P4664.cpp | P5434.cpp | P6918.cpp | P9266.cpp | P9758.cpp
+  ```
+- 2026/12/22
+  ```sh
+  └── luogu
+      └── P12416.cpp | P3784.cpp | P4389.cpp [cover] | P5404.cpp | P6821.cpp | P7111.cpp
+  ```
+- 2026/12/21
+  ```sh
+  └── luogu
+      └── P1196.cpp | P14759.cpp | P1525.cpp | P2024.cpp | P2294.cpp | P2661.cpp | P2720.cpp | P3899.cpp | P4747.cpp | P5651.cpp | P5937.cpp | P8600.cpp | P8779.cpp | P8844.cpp | P9233.cpp
+  ```
+- 2026/12/19
+  ```sh
+  └── luogu
+      └── P10421.cpp
+  ```
+- 2026/12/16
+  ```sh
+  ├── library_checker
+  │   └── Range_Linear_Add_Range_Min.cpp [cover]
+  └── luogu
+      └── P11790.cpp | P15130.cpp | P18121.cpp | P18127.cpp | P18361.cpp | P4243.cpp | P4647.cpp | P5155.cpp | P5494.cpp [cover]
+  ```
+- 2026/12/14
+  ```sh
+  └── luogu
+      └── P18120.cpp | P18125.cpp | P18129.cpp
+  ```
+- 2026/12/13
+  ```sh
+  └── luogu
+      └── P18122.cpp | P18123.cpp | P18126.cpp
+  ```
+- 2026/12/11
+  ```sh
+  └── luogu
+      └── P6578.cpp [cover]
+  ```
+- 2026/12/10
+  ```sh
+  └── luogu
+      └── P2839.cpp [cover] | P4587.cpp | P6466.cpp [cover]
+  ```
+- 2026/12/07
+  ```sh
+  └── luogu
+      └── P6164.cpp
+  ```
+- 2026/12/06
+  ```sh
+  └── regional
+      └── eu
+          └── 2018
+              └── 2018 icpc nwerc
+                  └── C.cpp | F.cpp | H.cpp
+  ```
+- 2026/12/05
+  ```sh
+  └── regional
+      └── eu
+          └── 2018
+              └── 2018 icpc nwerc
+                  └── A.cpp | B.cpp | D.cpp | E.cpp | G.cpp | I.cpp | J.cpp | K.cpp
+  ```
+- 2026/12/04
+  ```sh
+  └── luogu
+      └── P12092.cpp
+  ```
+- 2026/12/03
+  ```sh
+  └── luogu
+      └── P12102.cpp
+  ```
+- 2026/12/02
+  ```sh
+  └── luogu
+      └── P1622.cpp | P1775.cpp | P5569.cpp | P9893.cpp
+  ```
+- 2026/12/01
+  ```sh
+  └── luogu
+      └── P5567.cpp | P5762.cpp
+  ```
+- 2026/11/26
+  ```sh
+  └── luogu
+      └── P18091.cpp | P18092.cpp | P18093.cpp | P18094.cpp | P18097.cpp | P18099.cpp | P18100.cpp | P18101.cpp | P18102.cpp | P18103.cpp
+  ```
+- 2026/11/19
+  ```sh
+  └── luogu
+      └── P10216.cpp | P3199.cpp | P6080.cpp
+  ```
+- 2026/11/18
+  ```sh
+  └── luogu
+      └── P2075.cpp [cover] | P2158.cpp [cover] | P2398.cpp | P3803.cpp [cover] | P4099.cpp | P5325.cpp [cover]
+  ```
 - 2026/10/30
   ```sh
   ├── library_checker

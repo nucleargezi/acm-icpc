@@ -4,8 +4,8 @@
 
 void Yorisou() {
   INT(N, Q);
-  VEC(int, a, N);
-  range_linear_add_min<ll> seg({all(a)});
+  VEC(ll, a, N);
+  range_linear_add_min<ll> seg(move(a));
   FOR(Q) {
     INT(op, l, r);
     if (op == 0) {
@@ -17,7 +17,4 @@ void Yorisou() {
   }
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

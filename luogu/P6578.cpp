@@ -2,107 +2,78 @@
 #include "YRS/IO/fio.hpp"
 #include "YRS/ds/frac_cas/frac_cas_seg.hpp"
 
-struct DS {
-  struct X { ll s; int l, r; };
-  const int N, B, K;
-  vc<int> a, rk, pos;
-  vc<vc<X>> dat;
-  frac_cas_seg<int, 6> g;
-  vc<vc<int>> cut(var a, int B) {
-    int K = (si(a) + B - 1) / B;
-    vc<vc<int>> b(K);
-    FOR(i, si(a)) b[i / B].ep(a[i]);
-    FOR(i, K) sort(b[i]);
-    return b;
-  }
-  DS(const vc<int> &b, int c = 600)
-      : N(si(b)), B(c), K((N + B - 1) / B), a(b),
-        rk(N), pos(N), dat(K), g(cut(a, B)) {
-    FOR(i, K) {
-      int l = i * B, n = sz(i);
-      vc<int> p(n);
-      iota(all(p), l);
-      sort(p, [&](int x, int y) {
-        return a[x] < a[y] or (a[x] == a[y] and x < y);
-      });
-      FOR(k, n) pos[l + k] = p[k], rk[p[k]] = k;
-      build(i);
-    }
-  }
-  int sz(int b) { return min(B, N - b * B); }
-  void build(int b) {
-    int l = b * B, n = sz(b);
-    vc<int> f(n);
-    X c{};
-    dat[b].resize(n + 1), dat[b][0] = c;
-    FOR(i, n) {
-      int p = pos[l + i] - l, x = p ? f[p - 1] : 0, y = p + 1 < n ? f[p + 1] : 0;
-      f[p - x] = f[p + y] = x + y + 1;
-      c.s += 1ll * (x + 1) * (y + 1);
-      c.l = f[0], c.r = f[n - 1];
-      dat[b][i + 1] = c;
-    }
-  }
-  void set(int p, int x) {
-    if (a[p] == x) return;
-    int b = p / B, l = b * B, k = rk[p], n = sz(b);
-    Z &v = g[b];
-    if (x < a[p]) {
-      while (k and x < v[k - 1]) {
-        v[k] = v[k - 1], pos[l + k] = pos[l + k - 1], rk[pos[l + k]] = k, --k;
-      }
-    } else {
-      while (k + 1 < n and v[k + 1] < x) {
-        v[k] = v[k + 1], pos[l + k] = pos[l + k + 1], rk[pos[l + k]] = k, ++k;
-      }
-    }
-    a[p] = v[k] = x, pos[l + k] = p, rk[p] = k;
-    g.rebuild(b), build(b);
-  }
-  ll prod(int l, int r, int x) {
-    ll s = 0;
-    int c = 0;
-    Z f = [&](int l, int r) {
-      FOR(i, l, r) {
-        if (a[i] <= x) s += ++c;
-        else c = 0;
-      }
-    };
-    int ls = l / B, rs = (r - 1) / B;
-    if (ls == rs) f(l, r);
-    else {
-      f(l, (ls + 1) * B);
-      g.ub(ls + 1, rs, x, [&](int i, int k) {
-        var d = dat[i][k];
-        int n = sz(i);
-        s += d.s + 1ll * c * d.l, c = d.l == n ? c + n : d.r;
-      });
-      f(rs * B, r);
-    }
-    return s;
-  }
+struct dat {
+  u16 l, r;
+  int s;
 };
 
 void Yorisou() {
+  constexpr int B = 512;
   INT(N, Q);
   VEC(int, a, N);
-  DS g(a);
+  int K = ceil(N, B);
+  vc<vc<int>> bk(K);
+  vc<vc<u16>> id(K);
+  vc<vc<dat>> st(K);
+  Z upd = [&](int b) {
+    int len = si(id[b]), tot = 0, d[B]{};
+    st[b][0] = {0, 0, 0};
+    FOR(k, len) {
+      int p = id[b][k];
+      int x = p ? d[p - 1] : 0, y = p + 1 < len ? d[p + 1] : 0;
+      d[p - x] = d[p + y] = x + y + 1;
+      tot += (x + 1) * (y + 1);
+      int pl = d[0], pr = d[len - 1];
+      st[b][k + 1] = {u16(pl), u16(pr),
+          pl == len ? 0 : tot - (pl * (pl + 1) + pr * (pr + 1)) / 2};
+    }
+  };
+  FOR(b, K) {
+    int l = b * B, r = min(N, l + B), len = r - l;
+    vi I = argsort(span(bg(a) + l, bg(a) + r));
+    sh(bk[b], len), sh(id[b], len), sh(st[b], len + 1);
+    FOR(k, len) bk[b][k] = a[l + I[k]], id[b][k] = I[k];
+    upd(b);
+  }
+  frac_cas_seg<int, 3> fcs(move(bk));
+
   FOR(Q) {
     INT(op);
     if (op == 1) {
-      INT(i, x);
+      INT(i, y);
       --i;
-      g.set(i, x);
-    }
-    else {
+      if (a[i] == y) continue;
+      a[i] = y;
+      int b = i / B, o = i - b * B, p = 0;
+      Z &v = fcs[b];
+      Z &q = id[b];
+      while (q[p] != o) ++p;
+      while (p + 1 < si(v) and v[p + 1] < y) v[p] = v[p + 1], q[p] = q[p + 1], ++p;
+      while (p > 0 and y < v[p - 1]) v[p] = v[p - 1], q[p] = q[p - 1], --p;
+      v[p] = y, q[p] = o;
+      upd(b), fcs.re(b);
+    } else {
       INT(l, r, x);
       --l;
-      print(g.prod(l, r, x));
+      int bl = l / B, br = (r - 1) / B;
+      ll rs = 0, c = 0;
+      Z pt = [&](int i) {
+        if (a[i] <= x) ++c;
+        else rs += c * (c + 1) >> 1, c = 0;
+      };
+      if (bl == br) FOR(i, l, r) pt(i);
+      else {
+        FOR(i, l, (bl + 1) * B) pt(i);
+        fcs.ub(bl + 1, br, x, [&](int b, int k) {
+          Z [pl, pr, s] = st[b][k];
+          if (pl == si(id[b])) c += pl;
+          else c += pl, rs += (c * (c + 1) >> 1) + s, c = pr;
+        });
+        FOR(i, br * B, r) pt(i);
+      }
+      print(rs + (c * (c + 1) >> 1));
     }
   }
 }
 
-int main() {
-  Yorisou();
-  return 0;
-}
+int main() { Yorisou(); }

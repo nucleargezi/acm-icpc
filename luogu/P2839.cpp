@@ -1,55 +1,41 @@
-#define YRSD
 #include "YRS/all.hpp"
-#include "YRS/debug.hpp"
-// #include "YRS/IO/fast_io.hpp"
-// #include "YRS/random/rng.hpp"
-#include "YRS/ds/seg/segd.hpp"
-#include "YRS/al/m/max_subarray_sum.hpp"
+#include "YRS/IO/fio.hpp"
+#include "YRS/ds/frac_cas/next_prod_seg.hpp"
 
-#define tests 0
-#define fl 0
-#define DB 10
-using MX = monoid_max_subarray_sum<int>;
-using DS = segd_t<MX, true, int, 1 << 18>;
-using np = DS::np;
+struct M {
+  struct X {
+    int s, l, r;
+  };
+  X op(const X &a, const X &b) {
+    return {a.s + b.s, max(a.l, a.s + b.l), max(b.r, a.r + b.s)};
+  }
+  X unit() { return {0, 0, 0}; }
+};
+
 void Yorisou() {
   INT(N);
   VEC(int, a, N);
-  vc<int> f = a;
-  unique(f);
-  int sz = len(f);
-  vvc<int> v(sz);
-  FOR(i, N) {
-    int x = a[i];
-    v[lb(f, x)].ep(i);
-  }
-
-  DS seg(0, N);
-  vc<np> t(sz);
-  vc<MX::X> dat(N, MX::sing(-1));
-  for (int x : v[sz - 1]) dat[x] = MX::sing(1);
-  t[sz - 1] = seg.newnode(dat);
-  FOR_R(i, sz - 1) {
-    t[i] = t[i + 1];
-    for (int x : v[i]) {
-      t[i] = seg.set(t[i], x, MX::sing(1));
-    }
-  }
+  vi v = a;
+  unique(v);
+  int U = si(v);
+  vc<vc<pair<int, M::X>>> b(N);
+  FOR(i, N) b[i] = {{lb(v, a[i]), {1, 1, 1}}, {U, {-1, 0, 0}}};
+  next_prod_seg<M, int> seg(move(b));
 
   INT(Q);
-  int ans = 0, q[4];
+  int rs = 0;
   FOR(Q) {
-    FOR(i, 4) IN(q[i]), q[i] += ans, q[i] %= N;
-    std::sort(q, q + 4);
-    int a = q[0], b = q[1], c = q[2], d = q[3];
-    ++b, ++d;
-    int id = bina([&](int x) -> bool {
-      int s = seg.prod(t[x], b, c).s;
-      s += seg.prod(t[x], a, b).r;
-      s += seg.prod(t[x], c, d).l;
-      return s >= 0;
-    }, 0, sz);
-    print(ans = f[id]);
+    array<int, 4> q;
+    IN(q);
+    for (int &x : q) x = (ll(x) + rs) % N;
+    sort(q);
+    Z [l0, r0, l1, r1] = q;
+    int k = bina<0>([&](int x) {
+      return seg.prod(l0, r0, x).r + seg.prod(r0, l1 + 1, x).s +
+             seg.prod(l1 + 1, r1 + 1, x).l >= 0;
+    }, 0, U);
+    print(rs = v[k]);
   }
 }
-#include "YRS/aa/main.hpp"
+
+int main() { Yorisou(); }
