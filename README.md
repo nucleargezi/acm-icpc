@@ -4,7 +4,7 @@
 
 ## Platform Statistics
 #### Summary (since 2024/12)
-- 2026/12/25   problems: 5287;
+- 2026/12/29   problems: 5820;
 - 2026/10/30   problems: 5173;
 - 2026/09/27   problems: 5147;
 - 2026/08/26   problems: 4858;
@@ -29,6 +29,709 @@
 - 2025/01/30   problems: 833;
 - 2024/12/31   problems: 485;
 #### History (since 2025/03/12)
+- 2026/12/26
+  ```sh
+  ├── luogu
+  │   └── P10604.cpp | P17307.cpp | P2216.cpp | P3437.cpp | P3810.cpp [cover] | P3942.cpp | P4091.cpp | P4848.cpp | P5504.cpp | P6115.cpp | P8461.cpp | P9983.cpp
+  └── regional
+      └── cn
+          └── 2025
+              └── 2025 ICPC 上海
+                  └── E.cpp
+  ```
+- 2026/12/24
+  ```sh
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 CCPC 广州
+                  └── A.cpp | J.cpp | L.cpp | M.cpp
+  ```
+- 2026/12/05
+  ```sh
+  └── regional
+      ├── cn
+      │   └── 2022
+      │       └── 2022 ICPC 沈阳
+      │           └── C.cpp | D.cpp
+      └── la
+          ├── 2017
+          │   └── 2017 Mexico and Central America GP Repechaje
+          │       └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp
+          └── 2018
+              ├── 2018 Mexico and Central America GP Round 1
+              │   └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp
+              └── 2018 Mexico and Central America GP Round 2
+                  └── D.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp
+  ```
+- 2026/12/04
+  ```sh
+  └── regional
+      ├── la
+      │   ├── 2018
+      │   │   ├── 2018 Mexico and Central America GP Repechaje
+      │   │   │   └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp
+      │   │   └── 2018 Mexico and Central America GP Round 2
+      │   │       └── A.cpp | B.cpp | C.cpp | E.cpp
+      │   └── 2019
+      │       └── 2019 Mexico and Central America GP Round 1
+      │           └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp
+      └── ne
+          └── 2024
+              └── 2024 ICPC Northern Eurasia Finals
+                  └── A.cpp | E.cpp | G.cpp
+  ```
+- 2026/12/03
+  ```sh
+  └── regional
+      ├── la
+      │   └── 2019
+      │       └── 2019 Mexico and Central America GP Round 2
+      │           └── A.cpp | B.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp
+      └── ne
+          └── 2024
+              └── 2024 ICPC Northern Eurasia Finals
+                  └── K.cpp
+  ```
+- 2026/12/02
+  ```sh
+  └── regional
+      └── la
+          ├── 2018
+          │   └── 2018 ICPC Caribbean National
+          │       └── G.cpp
+          └── 2019
+              ├── 2019 Mexico and Central America GP Repechaje
+              │   └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp
+              └── 2019 Mexico and Central America GP Round 2
+                  └── C.cpp
+  ```
+- 2026/12/01
+  ```sh
+  └── regional
+      └── la
+          └── 2019
+              └── 2019 ICPC Bolivia Preliminary
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp
+  ```
+- 2026/11/30
+  ```sh
+  └── regional
+      └── la
+          └── 2012
+              └── 2012 ITESO Programming Tournament
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp
+  ```
+- 2026/11/29
+  ```sh
+  ├── regional
+  │   └── la
+  │       ├── 2016
+  │       │   └── 2016 ICPC Caribbean National
+  │       │       └── K.cpp
+  │       └── 2017
+  │           └── 2017 ICPC Caribbean National
+  │               └── B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp
+  └── ucup
+      └── 5
+          └── ucup5-8
+              └── A.cpp
+  ```
+- 2026/11/28
+  ```sh
+  ├── regional
+  │   └── la
+  │       ├── 2007
+  │       │   └── 2007 ICPC Bolivia First Phase
+  │       │       └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp
+  │       ├── 2016
+  │       │   └── 2016 ICPC Caribbean National
+  │       │       └── I.cpp | J.cpp
+  │       ├── 2017
+  │       │   └── 2017 ICPC Caribbean National
+  │       │       └── A.cpp
+  │       └── 2018
+  │           └── 2018 ICPC Caribbean National
+  │               └── J.cpp
+  └── ucup
+      ├── 2
+      │   └── ucup2-20
+      │       └── H.cpp | M.cpp
+      ├── 4
+      │   └── ucup4-17
+      │       └── G.cpp
+      └── 5
+          ├── ucup5-6
+          │   └── D.cpp
+          └── ucup5-8
+              └── L.cpp
+  ```
+- 2026/11/27
+  ```sh
+  └── regional
+      └── la
+          └── 2016
+              └── 2016 ICPC Caribbean National
+                  └── D.cpp | E.cpp | F.cpp | G.cpp | H.cpp
+  ```
+- 2026/11/26
+  ```sh
+  └── regional
+      ├── cn
+      │   └── 2026
+      │       └── 2026 CCPC 长春
+      │           └── A.cpp
+      └── la
+          ├── 2016
+          │   └── 2016 ICPC Caribbean National
+          │       └── A.cpp | B.cpp | C.cpp
+          ├── 2017
+          │   └── 2017 ICPC Caribbean Local
+          │       └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp
+          └── 2018
+              └── 2018 ICPC Caribbean National
+                  └── B.cpp | H.cpp | I.cpp | K.cpp | L.cpp
+  ```
+- 2026/11/25
+  ```sh
+  └── regional
+      └── la
+          └── 2018
+              ├── 2018 ICPC Bolivia Preliminary
+              │   └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp
+              └── 2018 ICPC Caribbean National
+                  └── A.cpp | C.cpp | D.cpp | E.cpp | F.cpp
+  ```
+- 2026/11/24
+  ```sh
+  └── prov
+      └── 2026
+          └── 2026 LNCPC
+              └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | J.cpp | K.cpp | L.cpp | M.cpp | N.cpp
+  ```
+- 2026/11/23
+  ```sh
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 CCPC 厦门
+                  └── I.cpp
+  ```
+- 2026/11/19
+  ```sh
+  └── ucup
+      └── 2
+          └── ucup2-20
+              └── A.cpp | F.cpp
+  ```
+- 2026/11/17
+  ```sh
+  └── regional
+      └── cn
+          └── 2023
+              └── 2023 CCPC 深圳
+                  └── I.cpp | K.cpp | M.cpp
+  ```
+- 2026/11/16
+  ```sh
+  └── regional
+      └── cn
+          └── 2023
+              └── 2023 CCPC 深圳
+                  └── A.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp
+  ```
+- 2026/11/14
+  ```sh
+  └── ucup
+      └── 5
+          └── ucup5-6
+              └── H.cpp
+  ```
+- 2026/11/13
+  ```sh
+  └── prov
+      ├── 2022
+      │   └── 2022 HECPC
+      │       └── D.cpp | F.cpp | H.cpp
+      └── 2023
+          └── 2023 HECPC
+              └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+  ```
+- 2026/11/12
+  ```sh
+  ├── prov
+  │   ├── 2024
+  │   │   └── 2024 HECPC
+  │   │       └── A.cpp | C.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp
+  │   └── 2025
+  │       └── 2025 HECPC -B -L
+  │           └── A.cpp [cover] | B.cpp | C.cpp [cover] | D.cpp [cover] | E.cpp [cover] | F.cpp [cover] | G.cpp [cover] | H.cpp [cover] | I.cpp [cover] | J.cpp [cover] | K.cpp [cover] | L.cpp | M.cpp [cover]
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 ICPC 武汉
+                  └── D.cpp
+  ```
+- 2026/11/11
+  ```sh
+  ├── prov
+  │   ├── 2024
+  │   │   └── 2024 LNCPC
+  │   │       └── A.cpp [cover] | B.cpp [cover] | C.cpp [cover] | D.cpp [cover] | E.cpp [cover] | F.cpp | G.cpp [cover] | I.cpp | J.cpp [cover] | K.cpp | L.cpp [cover] | M.cpp
+  │   └── 2025
+  │       └── 2025 JLCPC -E -I -K
+  │           └── K.cpp
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 ICPC 武汉
+                  └── I.cpp
+  ```
+- 2026/11/10
+  ```sh
+  └── prov
+      ├── 2024
+      │   └── 2024 JLCPC
+      │       └── H.cpp | J.cpp | K.cpp
+      └── 2025
+          └── 2025 JLCPC -E -I -K
+              └── A.cpp [cover] | B.cpp [cover] | C.cpp [cover] | D.cpp [cover] | F.cpp [cover] | G.cpp [cover] | H.cpp [cover] | J.cpp [cover] | L.cpp [cover]
+  ```
+- 2026/11/09
+  ```sh
+  ├── prov
+  │   └── 2024
+  │       └── 2024 JLCPC
+  │           └── A.cpp
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 ICPC 南京
+                  └── I.cpp | K.cpp | M.cpp
+  ```
+- 2026/11/06
+  ```sh
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 ICPC 沈阳
+                  └── H.cpp
+  ```
+- 2026/11/05
+  ```sh
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 ICPC 沈阳
+                  └── I.cpp | L.cpp
+  ```
+- 2026/11/04
+  ```sh
+  ├── prov
+  │   └── 2024
+  │       └── 2024 JLCPC
+  │           └── B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | I.cpp | L.cpp
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 CCPC 女生专场
+                  └── D.cpp | F.cpp | H.cpp | K.cpp
+  ```
+- 2026/11/03
+  ```sh
+  └── regional
+      ├── ap
+      │   └── 2018
+      │       └── 2018 ICPC Hanoi
+      │           └── A.cpp | B.cpp | C.cpp | D.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp
+      └── cn
+          ├── 2023
+          │   └── 2023 CCPC 哈尔滨
+          │       └── E.cpp
+          └── 2026
+              └── 2026 CCPC 女生专场
+                  └── A.cpp | B.cpp | C.cpp | E.cpp | L.cpp
+  ```
+- 2026/11/02
+  ```sh
+  └── regional
+      └── cn
+          └── 2023
+              └── 2023 CCPC 哈尔滨
+                  └── B.cpp | C.cpp | D.cpp | G.cpp | J.cpp
+  ```
+- 2026/11/01
+  ```sh
+  └── regional
+      └── cn
+          ├── 2023
+          │   └── 2023 CCPC 哈尔滨
+          │       └── H.cpp | L.cpp | M.cpp
+          └── 2026
+              └── 2026 ICPC 成都
+                  └── A.cpp | E.cpp | I.cpp
+  ```
+- 2026/10/31
+  ```sh
+  └── regional
+      └── cn
+          ├── 2025
+          │   └── 2025 ICPC 沈阳
+          │       └── B.cpp | G.cpp [cover] | I.cpp | K.cpp [cover] | M.cpp [cover]
+          └── 2026
+              └── 2026 ICPC 成都
+                  └── C.cpp | D.cpp | K.cpp | M.cpp
+  ```
+- 2026/10/30
+  ```sh
+  └── regional
+      └── cn
+          ├── 2023
+          │   └── 2023 ICPC 合肥 (ucup2-12)
+          │       └── K.cpp
+          └── 2025
+              └── 2025 ICPC 武汉
+                  └── A.cpp | B.cpp [cover] | C.cpp | D.cpp | G.cpp | H.cpp | K.cpp [cover] | M.cpp
+  ```
+- 2026/10/29
+  ```sh
+  └── regional
+      └── cn
+          ├── 2022
+          │   └── 2022 ICPC 西安
+          │       └── D.cpp
+          ├── 2025
+          │   └── 2025 ICPC 武汉
+          │       └── E.cpp [cover] | F.cpp
+          └── 2026
+              └── 2026 ICPC 西安
+                  └── H.cpp | M.cpp
+  ```
+- 2026/10/28
+  ```sh
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 ICPC 西安
+                  └── A.cpp
+  ```
+- 2026/10/26
+  ```sh
+  └── ucup
+      └── 5
+          └── ucup5-ex-1
+              └── L.cpp
+  ```
+- 2026/10/24
+  ```sh
+  └── ucup
+      └── 5
+          └── ucup5-ex-1
+              └── H.cpp | J.cpp | M.cpp
+  ```
+- 2026/10/23
+  ```sh
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 ICPC 西安
+                  └── J.cpp | L.cpp
+  ```
+- 2026/10/22
+  ```sh
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 ICPC 西安
+                  └── B.cpp | C.cpp | E.cpp | F.cpp | G.cpp | K.cpp
+  ```
+- 2026/10/21
+  ```sh
+  ├── prov
+  │   └── 2026
+  │       └── 2026 BJCPC
+  │           └── G.cpp | I.cpp | J.cpp
+  └── regional
+      └── cn
+          ├── 2022
+          │   └── 2022 CCPC 广州
+          │       └── B.cpp | C.cpp | E.cpp | I.cpp
+          └── 2023
+              └── 2023 ICPC 合肥 (ucup2-12)
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp [cover] | G.cpp | I.cpp [cover] | J.cpp [cover]
+  ```
+- 2026/10/20
+  ```sh
+  └── regional
+      └── cn
+          ├── 2022
+          │   └── 2022 CCPC 广州
+          │       └── H.cpp | K.cpp
+          └── 2026
+              └── 2026 CCPC 长春
+                  └── B.cpp | D.cpp | I.cpp
+  ```
+- 2026/10/19
+  ```sh
+  └── regional
+      └── cn
+          └── 2026
+              ├── 2026 CCPC 长春
+              │   └── C.cpp | G.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+              └── 2026 CCPC 长春 热身赛
+                  └── A.cpp | B.cpp | C.cpp | D.cpp
+  ```
+- 2026/10/15
+  ```sh
+  └── regional
+      └── cn
+          └── 2022
+              └── 2022 CCPC 威海
+                  └── A.cpp | B.cpp | C.cpp | G.cpp | I.cpp | J.cpp
+  ```
+- 2026/10/14
+  ```sh
+  ├── regional
+  │   └── cn
+  │       └── 2022
+  │           └── 2022 CCPC 威海
+  │               └── E.cpp | F.cpp
+  └── ucup
+      └── 4
+          └── ucup4-0
+              └── J.cpp | K.cpp
+  ```
+- 2026/10/13
+  ```sh
+  └── atcoder
+      └── other
+          └── AAL Contest 001
+              └── aalc001t.cpp
+  ```
+- 2026/10/12
+  ```sh
+  └── atcoder
+      └── other
+          └── AAL Contest 001
+              └── aalc001a.cpp | aalc001b.cpp | aalc001c.cpp | aalc001d.cpp | aalc001e.cpp | aalc001f.cpp | aalc001g.cpp | aalc001h.cpp | aalc001i.cpp | aalc001j.cpp | aalc001k.cpp | aalc001l.cpp | aalc001m.cpp | aalc001n.cpp | aalc001o.cpp | aalc001p.cpp | aalc001q.cpp | aalc001r.cpp | aalc001s.cpp
+  ```
+- 2026/10/11
+  ```sh
+  └── prov
+      └── 2026
+          └── 2026 BJCPC
+              └── F.cpp
+  ```
+- 2026/10/10
+  ```sh
+  ├── prov
+  │   └── 2026
+  │       └── 2026 BJCPC
+  │           └── A.cpp | B.cpp | E.cpp | H.cpp | K.cpp | L.cpp
+  └── regional
+      └── ap
+          └── 2019
+              └── 2019 ICPC Da Nang
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | K.cpp | L.cpp | M.cpp
+  ```
+- 2026/10/09
+  ```sh
+  ├── regional
+  │   └── ap
+  │       └── 2022
+  │           └── 2022 ICPC Ho Chi Minh City
+  │               └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+  └── ucup
+      ├── 4
+      │   └── ucup4-0
+      │       └── G.cpp
+      └── 5
+          ├── ucup5-1
+          │   └── H.cpp
+          └── ucup5-3
+              └── qoj20731.cpp
+  ```
+- 2026/10/07
+  ```sh
+  └── ucup
+      └── 3
+          └── ucup3-sfinal
+              └── qoj14017.cpp | qoj14018.cpp | qoj14019.cpp
+  ```
+- 2026/10/05
+  ```sh
+  └── ucup
+      ├── 4
+      │   └── ucup4-0
+      │       └── A.cpp | B.cpp
+      └── 5
+          └── ucup5-3
+              └── qoj20741.cpp
+  ```
+- 2026/10/04
+  ```sh
+  └── ucup
+      └── 4
+          ├── ucup4-0
+          │   └── D.cpp
+          └── ucup4-22
+              └── C.cpp | O.cpp
+  ```
+- 2026/10/03
+  ```sh
+  ├── camp_like
+  │   └── ptz
+  │       └── 2022 S
+  │           └── Day 2. ZJU Contest 1
+  │               └── qoj4799.cpp | qoj4800.cpp | qoj4806.cpp
+  └── ucup
+      └── 4
+          ├── ucup4-20
+          │   └── M.cpp
+          └── ucup4-22
+              └── B.cpp | D.cpp | E.cpp | L.cpp | M.cpp
+  ```
+- 2026/10/02
+  ```sh
+  └── ucup
+      └── 4
+          ├── ucup4-20
+          │   └── A.cpp
+          └── ucup4-21
+              └── C.cpp | D.cpp | E.cpp
+  ```
+- 2026/10/01
+  ```sh
+  └── ucup
+      └── 4
+          ├── ucup4-19
+          │   └── C.cpp | I.cpp | qoj17260_wait.cpp
+          └── ucup4-20
+              └── F.cpp | I.cpp | L.cpp
+  ```
+- 2026/09/30
+  ```sh
+  ├── camp_like
+  │   └── ptz
+  │       └── 2022 S
+  │           └── Day 2. ZJU Contest 1
+  │               └── qoj4808.cpp
+  └── ucup
+      └── 4
+          ├── ucup4-19
+          │   └── D.cpp | E.cpp | G.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+          └── ucup4-ex-3
+              └── H.cpp | J.cpp
+  ```
+- 2026/09/26
+  ```sh
+  ├── prov
+  │   └── 2026
+  │       └── 2026 JSCPC
+  │           └── A.cpp | B.cpp | C.cpp | E.cpp | F.cpp | H.cpp | I.cpp | K.cpp | L.cpp
+  └── ucup
+      └── 5
+          └── ucup5-1
+              └── F.cpp | G.cpp | K.cpp
+  ```
+- 2026/09/24
+  ```sh
+  └── camp_like
+      └── opencup
+          └── 2021
+              └── Stage 02 - Grand Prix of IMO
+                  └── A.cpp | B.cpp | D.cpp | F.cpp | G.cpp | H.cpp
+  ```
+- 2026/09/23
+  ```sh
+  └── camp_like
+      └── opencup
+          └── 2021
+              └── Stage 02 - Grand Prix of IMO
+                  └── E.cpp | M.cpp
+  ```
+- 2026/09/18
+  ```sh
+  ├── camp_like
+  │   └── opencup
+  │       └── 2019
+  │           └── Stage 05 - Grand Prix of Korea
+  │               └── B.cpp | K.cpp [cover]
+  └── prov
+      └── 2026
+          └── 2026 GZCPC
+              └── A_贵州历史文化名城.cpp | B_福泉.cpp | C_安顺.cpp | D_织金.cpp | E_思南.cpp | F_安龙.cpp | G_大方.cpp | H_普定.cpp | I_黎平.cpp | J_贞丰.cpp | K_石阡.cpp
+  ```
+- 2026/09/17
+  ```sh
+  └── camp_like
+      └── opencup
+          └── 2019
+              └── Stage 05 - Grand Prix of Korea
+                  └── G.cpp [cover] | I.cpp [cover]
+  ```
+- 2026/09/15
+  ```sh
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 ICPC 网络赛 2
+                  └── C.cpp
+  ```
+- 2026/09/10
+  ```sh
+  └── camp_like
+      └── opencup
+          └── 2021
+              └── Stage 13 - Grand Prix of Gomel
+                  └── C.cpp | E.cpp | J.cpp
+  ```
+- 2026/08/29
+  ```sh
+  └── ucup
+      └── 4
+          ├── ucup4-1
+          │   └── F.cpp | G.cpp
+          ├── ucup4-10
+          │   └── F.cpp | H.cpp | K.cpp | L.cpp
+          ├── ucup4-11
+          │   └── A.cpp | F.cpp | G.cpp
+          ├── ucup4-16
+          │   └── A.cpp | C.cpp
+          ├── ucup4-17
+          │   └── I.cpp | L.cpp
+          ├── ucup4-18
+          │   └── C.cpp | F.cpp | J.cpp
+          ├── ucup4-3
+          │   └── G.cpp | I.cpp | J.cpp | K.cpp
+          └── ucup4-8
+              └── F.cpp | H.cpp | I.cpp
+  ```
+- 2026/08/28
+  ```sh
+  ├── camp_like
+  │   └── opencup
+  │       └── 2021
+  │           └── Stage 15 - Grand Prix of Yuquan
+  │               └── B.cpp | D.cpp | F.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+  └── ucup
+      ├── 3
+      │   ├── ucup3-35
+      │   │   └── qoj10703.cpp | qoj10708.cpp | qoj10710.cpp | qoj10712.cpp
+      │   └── ucup3-40
+      │       └── F.cpp | I.cpp | N.cpp
+      └── 4
+          └── ucup4-1
+              └── B.cpp
+  ```
+- 2026/08/27
+  ```sh
+  └── regional
+      └── cn
+          └── 2018
+              └── 2018 ICPC EC-Final
+                  └── A.cpp | F.cpp | J.cpp | L.cpp
+  ```
 - 2026/12/25
   ```sh
   └── luogu
