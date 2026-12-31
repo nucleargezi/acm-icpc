@@ -78,8 +78,8 @@
   <g transform="translate(1112.36,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">qoj</text>
   </g>
-  <rect x="1162.01" y="518.448" width="63.4833" height="151.552" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
-  <text x="1193.75" y="510.448" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">512</text>
+  <rect x="1162.01" y="507.2" width="63.4833" height="162.8" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
+  <text x="1193.75" y="499.2" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">550</text>
   <g transform="translate(1193.75,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">regional</text>
   </g>
@@ -88,8 +88,8 @@
   <g transform="translate(1275.14,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">train</text>
   </g>
-  <rect x="1324.79" y="609.024" width="63.4833" height="60.976" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
-  <text x="1356.53" y="601.024" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">206</text>
+  <rect x="1324.79" y="606.656" width="63.4833" height="63.344" fill="#e6adb8" stroke="#f3d5dc" stroke-width="1"/>
+  <text x="1356.53" y="598.656" text-anchor="middle" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">214</text>
   <g transform="translate(1356.53,686) rotate(-45)">
     <text text-anchor="end" font-size="13" font-family="Segoe UI, Arial, sans-serif" fill="#121212">ucup</text>
   </g>

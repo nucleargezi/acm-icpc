@@ -1,4 +1,103 @@
 #### History (since 2025/03/12)
+- 2027/01/01
+  ```sh
+  └── regional
+      ├── ap
+      │   └── 2025
+      │       └── 2025 ICPC Japan Online
+      │           └── H.cpp | I.cpp
+      └── na
+          └── 2025
+              └── 2025 ICPC NAQ
+                  └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp | J.cpp | K.cpp | L.cpp | M.cpp
+  ```
+- 2026/12/31
+  ```sh
+  ├── regional
+  │   └── ap
+  │       └── 2025
+  │           └── 2025 ICPC Japan Online
+  │               └── A.cpp | B.cpp | C.cpp | D.cpp | E.cpp | F.cpp | G.cpp
+  └── ucup
+      └── 5
+          └── ucup5-10
+              └── J.cpp | M.cpp
+  ```
+- 2026/12/29
+  ```sh
+  └── regional
+      └── ap
+          └── 2026
+              └── 2026 ICPC Seoul
+                  └── A.cpp
+  ```
+- 2026/12/27
+  ```sh
+  └── regional
+      └── ap
+          └── 2026
+              └── 2026 ICPC Seoul
+                  └── M.cpp
+  ```
+- 2026/12/19
+  ```sh
+  └── ucup
+      └── 5
+          └── ucup5-10
+              └── D.cpp | E.cpp | F.cpp | G.cpp | H.cpp | I.cpp
+  ```
+- 2026/12/16
+  ```sh
+  └── regional
+      └── ap
+          └── 2026
+              └── 2026 ICPC Seoul
+                  └── C.cpp | I.cpp | L.cpp
+  ```
+- 2026/12/14
+  ```sh
+  └── regional
+      └── ap
+          └── 2026
+              └── 2026 ICPC Seoul
+                  └── B.cpp | E.cpp | G.cpp | H.cpp | K.cpp
+  ```
+- 2026/12/13
+  ```sh
+  └── regional
+      ├── ap
+      │   └── 2026
+      │       └── 2026 ICPC Seoul
+      │           └── D.cpp
+      └── cn
+          └── 2026
+              └── 2026 ICPC 沈阳
+                  └── L.cpp
+  ```
+- 2026/12/10
+  ```sh
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 ICPC 沈阳
+                  └── H.cpp | M.cpp
+  ```
+- 2026/12/07
+  ```sh
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 ICPC 沈阳
+                  └── C.cpp
+  ```
+- 2026/12/06
+  ```sh
+  └── regional
+      └── cn
+          └── 2026
+              └── 2026 ICPC 沈阳
+                  └── J.cpp
+  ```
 - 2026/12/26
   ```sh
   ├── luogu

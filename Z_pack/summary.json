@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29 12:38:03",
+  "updated_at": "2027-01-01 06:47:22",
   "root": "/home/yorisou/Yorisou_record",
-  "total": 5820,
+  "total": 5866,
   "platforms": {
     "aizu": 24,
     "atcoder": 1032,
@@ -16,9 +16,9 @@
     "project_euler": 17,
     "prov": 444,
     "qoj": 193,
-    "regional": 512,
+    "regional": 550,
     "train": 0,
-    "ucup": 206,
+    "ucup": 214,
     "uoj": 30,
     "yukicoder": 311
   }
